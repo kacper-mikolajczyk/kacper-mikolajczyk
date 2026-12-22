@@ -1,16 +1,13 @@
-## Hi there 👋
+# Kacper Mikołajczyk
 
-<!--
-**kacper-mikolajczyk/kacper-mikolajczyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Applied Computer Science student at Lodz University of Technology, Poland.
 
-Here are some ideas to get you started:
+- Learning Linux administration, networking and cybersecurity
+- Running my own Debian server with Docker
+- Building websites and online stores at [KM Works](https://kmworks.pl)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- [devops-status-api](https://github.com/kacper-mikolajczyk/devops-status-api): a small Flask API with Docker and GitHub Actions
+
+Contact: kontakt@kmworks.pl
